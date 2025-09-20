@@ -1,0 +1,180 @@
+body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #ffffff;
+    min-height: 100vh;
+    padding-bottom: 80px;
+}
+header {
+    display: block;
+    background-color: #2f007a;
+    color: #ffffff;
+    text-align: center;
+    padding: 10px 20px;
+}
+
+div {
+    background-color: #80d7ff;
+    padding: 10px 20px;
+    text-align: center;
+}
+
+div.nav {
+    margin-left: 0;
+    padding-left: 0;
+}
+
+.nav li {
+    display: inline-block;
+    list-style: none;
+    margin: 0 5px;
+}
+
+div.nav a {
+    display: block;
+    width: 5em;
+    padding: 10px;
+    background-color: #2f007a;
+    text-decoration: none;
+    color: #ffffff;
+    text-align: center;
+    border-radius: 10px;
+}
+
+div.nav a:hover {
+    background-color: #190042;
+    color: #ffffff;
+}
+
+.main {
+    background-color: #ffffff;
+    padding: 20px;
+    overflow: auto;
+}
+
+.menu {
+    float: left;
+    width: 25%;
+    background-color: #f0f0f0;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.menu h2 {
+    margin-top: 0;
+}
+
+.menu ul {
+    list-style: disc;
+    padding-left: 20px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #007bff;
+}
+
+.content {
+    float: left;
+    width: 70%;
+    margin-left: 20px;
+}
+
+.aside {
+    background-color: #f0f0f0;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.aside h2 {
+    margin-top: 0;
+}
+.button {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #2f007a;
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: center;
+}
+
+thead {
+    background-color: #2f007a; 
+    color: #ffffff;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.highlight-row {
+    background-color: #f9e79f; 
+}
+
+.feedback-form {
+    width: 100%;
+    max-width: 400px;
+    background-color: #f0f0f0;
+    padding: 20px;
+    margin: 20px auto;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.feedback-form label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.feedback-form input,
+.feedback-form select,
+.feedback-form textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.feedback-form button {
+    margin-top: 15px;
+    padding: 10px;
+    width: 100%;
+    background-color: #2f007a; 
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.feedback-form button:hover {
+    background-color: #190042;
+}
+
+.footer {
+    background-color: #2f007a;
+    color: #ffffff;
+    text-align: center;
+    padding: 15px;
+    clear: both;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
